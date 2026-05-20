@@ -1,0 +1,15 @@
+{
+  "name": "phishguard-edu",
+  "version": "1.0.0",
+  "description": "Educational Phishing Simulation Tool - For Academic Use Only",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "keywords": ["cybersecurity", "education", "phishing-simulation"],
+  "license": "MIT"
+}
